@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-cal-orange: #fe895a;
+  --color-cal-pagebg: #f6f6f6;
+  --color-cal-orange-700: #fa722e;
+  --color-cal-pagebg-dark: black;
+  --font-poppins: Poppins, sans-serif;
+  --font-dm-sans: DM Sans, sans-serif;
+}
+
+/* #9f7aea */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    @apply bg-cal-pagebg;
+  }
+  .gradient-orange {
+    @apply bg-gradient-to-br from-cal-orange to-cal-orange-700;
+  }
+}
+
+@layer nav {
+  .nav-title {
+    @apply font-poppins font-medium text-[20px] leading-none tracking-normal text-[#1E1E1E];
+  }
+  .nav-link {
+    @apply bg-white;
+  }
+  .nav-icon {
+    @apply text-[#3D3D3D];
+  }
+}
+
+@layer components {
+  .comp-base {
+    @apply bg-white rounded-[28px] p-6;
+  }
+
+  .comp-title {
+    @apply font-poppins font-medium text-2xl leading-none tracking-normal text-[#1E1E1E];
+  }
+}
+
+@layer buttons {
+  .btn-colors {
+    @apply bg-cal-orange text-white hover:brightness-110;
+  }
+  .btn-colors-2 {
+    @apply bg-cal-orange-700 text-white hover:brightness-110;
+  }
+  .btn-text {
+    @apply font-dm-sans font-medium text-base leading-none tracking-normal text-right;
+  }
+}

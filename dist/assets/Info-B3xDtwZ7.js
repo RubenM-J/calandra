@@ -1,0 +1,1 @@
+import{j as e}from"./index-Cjo7R3tU.js";const l=({message:t,className:r="",icon:s})=>e.jsxs("div",{className:`flex flex-col items-center justify-center h-full min-h-screen ${r}`,children:[s&&e.jsx("div",{className:"text-gray-500 mb-3",children:s}),e.jsx("p",{className:"text-gray-500 text-center",children:t})]});export{l as I};

@@ -1,0 +1,1 @@
+import{j as a}from"./index-Cjo7R3tU.js";const n=({onClick:o,children:r="Cancel",className:t="",disabled:e=!1})=>a.jsx("button",{onClick:o,disabled:e,className:`px-6 py-3 border border-gray-300 rounded-xl text-gray-700 font-medium hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed ${t}`,children:r});export{n as C};

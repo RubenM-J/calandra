@@ -1,0 +1,1 @@
+import{j as r,t as s}from"./index-Cjo7R3tU.js";const a=({message:e=s("error"),className:t=""})=>r.jsx("div",{className:`flex items-center justify-center gap-2 text-gray-400 ${t}`,children:r.jsx("span",{children:e})});export{a as E};
