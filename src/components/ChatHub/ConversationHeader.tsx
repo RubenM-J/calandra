@@ -11,7 +11,6 @@ type ConversationHeaderProps = {
 
 const ConversationHeader: React.FC<ConversationHeaderProps> = ({
   clientName,
-  clientId,
   onClose,
   onShowClientDetails,
 }) => {

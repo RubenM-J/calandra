@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
   ConversationResponse,
-  MessageResponse,
   NormalizedMessageResponse,
 } from "../../types/conversation";
 import ConversationListItem from "./ConversationListItem";

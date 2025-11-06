@@ -5,8 +5,6 @@ import GeneralSalonEdits from "../SalonEdit/GeneralSalonEdits";
 import ContactEdits from "../SalonEdit/ContactEdits";
 import OpeningHoursEdits from "../SalonEdit/OpeningHoursEdits";
 import StaffEdits from "../SalonEdit/StaffEdits";
-import { useProfile } from "../../hooks/queries/useProfileQuery";
-import TreatmentEdits from "../SalonEdit/TreatmentEdits";
 import AddTreatmentModal from "../SalonEdit/AddTreatmentModal";
 import { useCreateTreatmentMutation } from "../../hooks/queries/useTreatmentQuery";
 import { CreateTreatmentRequest } from "../../hooks/queries/useTreatmentQuery";
@@ -19,7 +17,6 @@ interface ParentProps {
 }
 
 const Parent = ({ activeTab, tempSalon, setTempSalon, originalSalon }: ParentProps) => {
-  const { data: profile } = useProfile();
   const { mutateAsync: createTreatment, status: createStatus } = useCreateTreatmentMutation();
   const [showAddTreatmentModal, setShowAddTreatmentModal] = useState(false);
   const [contactOriginalSalon, setContactOriginalSalon] = useState<SalonContactData>({
@@ -30,10 +27,6 @@ const Parent = ({ activeTab, tempSalon, setTempSalon, originalSalon }: ParentPro
   const [openingHoursOriginalSalon, setOpeningHoursOriginalSalon] = useState<OpeningHoursData[]>(
     originalSalon.openingHours
   );
-
-  const handleAddTreatment = () => {
-    setShowAddTreatmentModal(true);
-  };
 
   const handleSaveTreatment = async (treatment: CreateTreatmentRequest) => {
     try {
@@ -64,10 +57,6 @@ const Parent = ({ activeTab, tempSalon, setTempSalon, originalSalon }: ParentPro
       )}
       {activeTab === "treatment"  && (
         <>
-          <TreatmentEdits
-            originalSalon={originalSalon}
-            onAddTreatment={handleAddTreatment}
-          />
           <AddTreatmentModal
             isOpen={showAddTreatmentModal}
             onClose={handleCancelAddTreatment}
