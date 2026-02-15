@@ -1,4 +1,4 @@
-import { addDays, format, isToday, Locale, parse, parseISO, startOfWeek } from "date-fns";
+import { addDays, format, isToday, Locale, parseISO, startOfWeek } from "date-fns";
 import { AppointmentData } from "../../types/agenda";
 import { StaffData } from "../../types/staff";
 import { OpeningHoursData } from "../../types/openingHours";
