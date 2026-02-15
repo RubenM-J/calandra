@@ -1,4 +1,4 @@
-import { addDays, format, isToday, Locale, parse, startOfWeek } from "date-fns";
+import { addDays, format, isToday, Locale, parse, parseISO, startOfWeek } from "date-fns";
 import { AppointmentData } from "../../types/agenda";
 import { StaffData } from "../../types/staff";
 import { OpeningHoursData } from "../../types/openingHours";
@@ -150,9 +150,9 @@ const WeekView = ({ date, appointments, staffList, openingHours }: Props) => {
 
   const parseAppointmentDate = useCallback(
     (startDate: string) => {
-      return parse(startDate, "dd/MM/yyyy, HH:mm", new Date(), { locale });
+      return parseISO(startDate);
     },
-    [locale]
+    []
   );
 
   const handleAppointmentClick = (
